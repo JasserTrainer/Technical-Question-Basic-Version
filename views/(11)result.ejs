@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+	<meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Result | IT-TecQuestions</title>
+    <link rel="stylesheet" href="/css/resultdesign.css"/>
+  <link rel="stylesheet" href="/css/navigation.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+	</head>
+	<body>
+    <section class="headersnew">        
+      <img src="/images/card2.jpg" alt="icon" width="60px" height="60px" class="iconnew">
+      <strong class="sitenamenew">IT-Tec Question</strong>
+      <ul class="navigationnew">                 
+          <li class="navitemnew activenew">
+            <a href="/" style="color: aqua; text-decoration: none;"> <span >Home</span></a>
+          </li>
+          <li class="navitemnew">
+            <a href="/Main"> <span >Jobs Title</span></a>
+        </li>
+        <li class="navitemnew">
+          <a href="/review"> <span >Reviews</span></a>
+      </li>
+          <li class="navitemnew">
+            <a href="<%= path %>"> <span ><%= name %></span></a>
+          </li>
+         
+        
+      </ul>
+  </section>
+<!-- MAIN CONTENT -->
+<div class="container-fluid">
+        <!-- INFO -->
+        <section id="info" class="dark">
+          <h2 class="titletext ">Your Experties</h2>
+            <div class="container experties">
+              <div class="row">
+                 <div class="col-12" style="margin-top: 25px;">
+                    <h1 class="titletextformark">Your Mark</h1>
+                    <h6 class="titletextformark"><%= mark %>/20</h6>
+                    <div class="progress">
+                      <div class="progress-bar progress-bar-striped bg-info progress-bar-animated"
+                       role="progressbar" id="mainp"
+                       aria-valuenow="60" 
+                          aria-valuemin="0" 
+                          aria-valuemax="100"><%= (mark/20*(100)) %>%</div>
+                      </div>
+                 </div> 
+                 <div class="col-6" style="margin-top: 25px;">
+                    <h1 class="titletextformark">General Question</h1>
+                    <h6 class="titletextformark"><%= gm %>/<%= gt %></h6>
+                   <div class="progress">
+                       <div class="progress-bar progress-bar-striped bg-info progress-bar-animated" id="op1" role="progressbar"
+                         aria-valuenow="60" 
+                         aria-valuemin="0" 
+                         aria-valuemax="100"><%= (gm/gt*(100)) %> %</div>
+                     </div>
+                </div> 
+                <div class="col-6" style="margin-top: 25px;">
+                    <h1 class="titletextformark">Basics Questions</h1>
+                    <h6 class="titletextformark"><%= bm %>/<%= bt %></h6>
+                   <div class="progress">
+                       <div class="progress-bar progress-bar-striped bg-info progress-bar-animated" 
+                        id="op2" role="progressbar" 
+                        aria-valuenow="60" 
+                         aria-valuemin="0"
+                          aria-valuemax="100"><%= (bm/bt*(100)) %> %</div>
+                     </div>
+                </div> 
+                <div class="col-6" style="margin-top: 25px; margin-left: 290px;">
+                    <h1 class="titletextformark">Spechialize Question</h1>
+                    <h6 class="titletextformark"><%= sm %>/<%= st %></h6>
+                   <div class="progress">
+                       <div class="progress-bar progress-bar-striped bg-info progress-bar-animated"
+                        id="op3" role="progressbar" 
+                          aria-valuenow="60"  
+                          aria-valuemin="0"
+                          aria-valuemax="100">
+                        <%= (sm/st*(100)) %> %</div>
+                     </div>
+                </div> 
+              </div>
+            </div>
+            <div>
+              <button style="margin-top: 45px; margin-left: 310px; 
+              background-color: white;
+              border-radius: 10px; width: 50%;" >
+                <a href="/Addreview">Add Review</a>
+              </button>
+            </div>
+        </section>	
+     <!-- FOOTER  -->
+     </div><!-- /.container-fluid -->
+      <!-- SCRIPT -->
+      <script >
+        window.onload = function() {
+          //1
+          const myVar = '<%- JSON.stringify(mark) %>';
+          document.getElementById("mainp").style.width=(myVar/20*(100))+"%";
+          //2
+          const gtotal = '<%- JSON.stringify(gt) %>';
+          const gsum = '<%- JSON.stringify(gm) %>';
+          document.getElementById("op1").style.width=(gsum/gtotal*(100))+"%";
+          //3
+          const btotal = '<%- JSON.stringify(bt) %>';
+          const bsum = '<%- JSON.stringify(bm) %>';
+          document.getElementById("op2").style.width=(bsum/btotal*(100))+"%";
+          //4
+          const stotal = '<%- JSON.stringify(st) %>';
+          const ssum = '<%- JSON.stringify(sm) %>';
+          document.getElementById("op3").style.width=(ssum/stotal*(100))+"%";
+        }
+      </script>
+	</body>
+</html>

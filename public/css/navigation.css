@@ -1,0 +1,34 @@
+.headersnew{
+    padding: 4px;
+    width: 100%;
+    background-color: #1F2833     ;
+    color: #f6f5f5;
+}
+.navitemnew{
+    display: inline-block;
+    width:12%;
+    font-size: 18px;
+    color: aqua; 
+    text-decoration: none;
+}
+.navitemnew:hover{
+    text-decoration: underline #f6f5f5;
+    
+}
+.activenew{
+    color: #45A29E ;
+}
+.navigationnew{
+    display: inline-block;
+     width: 64%;
+     margin-left: 26px;
+}
+.sitenamenew{
+    font-weight: bold;
+    font-size: 24px;
+}
+.iconnew{
+    margin-left: 70px;
+    border-radius: 50%;
+    margin-bottom: 13px;
+}

@@ -1,0 +1,102 @@
+    ul li a{
+        margin-right: 20px;
+    }
+    .blogShort{ border-bottom:1px solid #ddd;}
+    .add{background: #333; padding: 10%; height: 300px;}
+    /**/
+    .nav-sidebar {
+        width: 100%;
+        padding: 8px 0;
+        border-right: 1px solid #ddd;
+    }
+    .nav-sidebar a {
+        color: #333;
+        -webkit-transition: all 0.08s linear;
+        -moz-transition: all 0.08s linear;
+        -o-transition: all 0.08s linear;
+        transition: all 0.08s linear;
+    }
+    .nav-sidebar .active a {
+        cursor: default;
+        background-color: #34ca78;
+        color: #fff;
+    }
+    .nav-sidebar .active a:hover {
+        background-color: #37D980;
+    }
+    .nav-sidebar .text-overflow a,
+    .nav-sidebar .text-overflow .media-body {
+        white-space: nowrap;
+        overflow: hidden;
+        -o-text-overflow: ellipsis;
+        text-overflow: ellipsis;
+    }
+    
+    .btn-blog {
+        color: black;
+        background-color: #fff ;
+        border-color: #c5c5c5 ;
+        border-radius:10px;
+        margin-bottom:10px;
+        width: 40%;
+        margin-right: 262px;
+        margin-top: 40px;
+    }
+    .btn-blog:hover{
+     background-color: #34ca78;
+    }
+    .tot{
+        margin-top: 30px;
+        margin-left: 140px;
+    }
+    .text{
+        font-size: 22px;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        text-align: center;
+    }
+    .text2{
+        font-size: 18px;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    .btn-blog:hover,
+    .btn-blog:focus,
+    .btn-blog:active,
+    .btn-blog.active,
+    .open .dropdown-toggle.btn-blog {
+        color: white;
+        background-color:#45A29E ;
+    }   
+    body{
+       /*background: url(https://static.wixstatic.com/media/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.jpg/v1/fill/w_1349,h_412,al_b,q_85,usm_0.66_1.00_0.01/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.webp);*/
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height:100vh;
+        overflow:auto; 
+        }
+       
+    hr{
+        width: 90%;
+        height: 12px;
+
+    }
+    .mais{
+        border: none;
+        padding: 16px;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 2px 2px 15px #45A29E ;
+    }
+    .mais:hover{
+        transform: scale(1.02);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06)
+    }
+    .maincat{
+        position: absolute;
+        padding: 10px;
+        width: 90%;
+        border: none;
+        border-radius: 10px;
+        top: 15%;
+        left: 5%;
+    }

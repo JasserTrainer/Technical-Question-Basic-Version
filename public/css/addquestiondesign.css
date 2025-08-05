@@ -1,0 +1,37 @@
+.form-control{
+    border: solid;
+    width: 100%;
+    border-color: #1F2833  ;
+}
+
+.addques{
+    position: absolute;
+    top: 15%;
+    left: 8%;
+    background-color: #fff;
+    box-shadow: 2px 2px 15px #45A29E ;
+}
+
+.applay{
+    border-radius:4px;
+     margin-left: 74px;
+     margin-top: 42px;
+     background-color: #fff;
+     color: black;
+     border: solid;
+     border-color: #45A29E;
+     border-radius: 10px;
+}
+.applay:hover{
+    background-color: #45A29E;
+}
+h1{
+    text-align: center;
+    margin: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hr{
+    width: 50%;
+    margin-left: 250px;
+    text-align: center;
+}

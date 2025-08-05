@@ -1,0 +1,315 @@
+body{
+  background: url(https://static.wixstatic.com/media/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.jpg/v1/fill/w_1349,h_412,al_b,q_85,usm_0.66_1.00_0.01/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.webp);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height:100vh;
+  overflow:auto;
+}
+  .header-img {
+    width: 100%;
+    height: 100vh;
+    background-size: 100% 90%;
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+  .header {
+    padding: 40px;
+    text-align: center;
+    width: 600px;
+    height: 300px;
+    color:#000000 ;
+    background-color: #f9f3f3;
+    font-style: normal;
+    background-position: left;
+    background-size: 30%;
+    font-size: 60px;
+    position: absolute;
+    bottom: 8px;
+    right: 10px;
+    top: 55%;
+  }
+  p,blockquote{
+    font-size: 28px;
+    text-align: left;
+    margin-bottom: initial;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+  }
+  .line{
+    width: 100%;
+    height: 47px;
+    border-bottom: 1px solid rgb(255, 254, 254);
+    padding-bottom: 50px;
+    }
+                                             /* end the first */
+                           
+      h8 {
+      margin:0px;
+      font-size:30px;
+       font-weight:700;
+       font-family: serif;
+       color:#66FCF1 ;
+
+       }
+                            
+    p  {
+      font-size:17px;
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      color: rgb(255, 255, 255);
+      }
+                            
+    .center  {
+        height: 500px;
+        width: 90%;
+        margin-left: 150px; 
+        border-radius: 10px;
+        margin-bottom: 50px;
+        padding: 30px;
+        margin-top: 90px;
+        margin-bottom:130px;
+       
+     
+    }
+    .heading{
+      font-size: 28px;
+      color:#45A29E     ;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+    
+    /* Float four columns side by side */
+    .columma{
+      width: 22%;
+      padding: 20px;
+      margin-left: 10px;
+      margin-top: 40px;
+      height:380px;
+      border: solid;
+      border-color: #f9f3f3;
+      border-radius: 15px;
+      color:#0B0C10;  
+      text-align: center;
+      background-color: #f9f3f3;
+      font-size: 19px;
+    }
+    .columma:hover{
+      background-color: #45A29E  ;
+    }
+    .texto{
+      font-size: 20px;
+      text-align: center;
+      font-family:Georgia, 'Times New Roman', Times, serif;
+    }
+    /* Remove extra left and right margins, due to padding in columns */
+    .row {margin: 0 -5px;}
+    
+    /* Clear floats after the columns */
+    .row:after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    
+    /* Style the counter cards */
+    .card {
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2); /* this adds the "card" effect */
+      padding: 16px;
+      text-align: center;
+      background-color:#9494a1;
+      font-family:Georgia, 'Times New Roman', Times, serif;
+       box-shadow: cornsilk;
+       margin-left: 150px;
+       border-radius: 30px;
+       border-color: cornsilk;
+  }
+    
+    /* Responsive columns - one column layout (vertical) on small screens */
+    @media screen and (max-width: 600px) {
+      .column {
+        width: 100%;
+        display: block;
+        margin-bottom: 20px;
+      }
+    }
+                            
+                       
+                                           /* end the card */
+
+      .contact{
+        padding: 4%;
+        height: 660px;
+        width: 110%;
+       
+        margin-top: 50px;
+      }
+      .col-md-3{
+        background:#45A29E ;
+        padding: 4%;
+        margin-top: 40px;
+        border-top-left-radius: 0.5rem;
+        border-bottom-left-radius: 0.5rem;
+      }
+      .contact-info{
+        margin-top:10%;
+        background-color: #45A29E ;
+      }
+      .contact-info img{
+        margin-bottom: 15%;
+      }
+      .contact-info h2{
+        margin-bottom: 10%;
+      }
+      .col-md-9{
+        margin-top: 40px;
+        background: #fff;
+        padding: 2%;
+        border-top-right-radius: 0.5rem;
+        border-bottom-right-radius: 0.5rem;
+      }
+      .contact-form label{
+        font-weight:500;
+      }
+      .contact-form button{
+        background:#9494a1;
+        color: #fff;
+        font-weight: 600;
+        width: 25%;
+        margin: 20px;
+      }
+      .contact-form button:focus{
+        box-shadow:none;
+      }
+      h1{
+        display: inline-block;
+        font-family: Serif;
+        margin-right: 60px;
+      }
+      h4{
+        font-size: 20px;
+        text-align: left;
+      }
+      * {box-sizing:border-box}
+      * {box-sizing:border-box}
+      h5{
+        color:#fff; ;
+      font-size: 35px;
+     padding-top: 20px; 
+     margin-top: 20px;
+     margin-left: 190px;
+          }
+      /* Style the submit button with a specific background color etc */
+    input[type=submit]  {
+   background-color: #45A29E ;
+   color: white;
+   padding: 14px 40px;
+   border: none;
+   width: 20%;
+   border-radius: 8px;
+   cursor: pointer;
+   font-family: Serif;
+   margin: 20px;
+}
+
+/* When moving the mouse over the submit button, add a darker green color */
+input[type=submit]:hover  {
+  color: #000000;
+}
+
+                                    /* end the contant us */
+                                   
+      /* Slideshow container */
+      .slideshow-container {
+        height: 440px;
+        width: 80%;
+        position: relative;
+        margin:inherit;
+        background-color: #f9f3f3;
+        margin-left: 150px;
+        border-radius: 10px;
+        padding: 5px;
+      
+            }
+      
+      /* Hide the images by default */
+      .mySlides {
+
+        width: 90%;
+        height: 100px;
+        display:none;
+        margin-top: 20px;
+      
+      }
+      .arrow{
+        background-color: #000 ;
+      }
+      
+      /* Next & previous buttons */
+      .prev, .next {
+        cursor: pointer;
+        position: absolute;
+        top: 50%;
+        width: auto;
+        margin-top: -22px;
+        padding: 16px;
+        color: white;
+        font-weight: bold;
+        font-size: 30px;
+        transition: 0.6s ease;
+        border-radius: 0 3px 3px 0;
+        user-select: none;
+
+      }
+      
+      /* Position the "next button" to the right */
+      .next {
+        right: 0;
+        border-radius: 3px 0 0 3px;
+      }
+      
+      /* On hover, add a black background color with a little bit see-through */
+      .prev:hover, .next:hover {
+        background-color:#ffffff;
+        color: rgb(44, 43, 95);
+      }
+      
+      
+      /* The dots/bullets/indicators */
+      .dot {
+        cursor: pointer;
+        height: 15px;
+        width: 15px;
+        margin: 0 2px;
+        margin-top:  360px; ;
+        background-color: #bbb;
+        border-radius: 50%;
+        display: inline-block;
+        transition: background-color 0.s ease;
+      }
+      
+      .active, .dot:hover {
+        background-color: #717171;
+      }
+      .slideshow-container{
+        height: 500px;
+        margin-left: 155px;
+        margin-bottom: 20px;
+      }
+      /* Fading animation */
+      .fade {
+        -webkit-animation-name: fade;
+        -webkit-animation-duration: 0.1s;
+        animation-name: fade;
+        animation-duration: 2.0s;
+      }
+      
+      @-webkit-keyframes fade {
+        from {opacity: .3}
+        to {opacity: 1}
+      }
+      
+      @keyframes fade {
+        from {opacity: .3}
+        to {opacity: 1}
+      }

@@ -1,0 +1,113 @@
+.container-fluid > section{
+  padding-bottom: 60px;
+  padding-top: 40px;
+}
+.light {
+  background-color: #fff;
+  color: #000;
+}
+.dark {
+  background-color: #fff ;
+  width: 80%;
+  margin-left: 125px;
+  margin-top: 45px;
+  background-image: url(../img/pattern_40.gif);
+  background-position: top left;
+  background-repeat: repeat;
+  box-shadow: 2px 5px 15px #45A29E ;
+  color: #fff;
+}
+.bg-primary{
+  background-color: #45A29E;
+}
+.light .title,
+.dark .title{
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 25px 55px;
+}
+
+.light .title h2:after,
+.dark .title h2:after{
+  content: "";
+  display: block;
+  background-color: #222222;
+  width: 50px;
+  height: 1px;
+  margin: 15px auto 0;
+}
+
+.dark .title h2:after{
+  background-color: #fff;
+}
+
+header.title h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  position: relative;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.light h2 span {
+  color: #008ED6;
+}
+
+.dark strong,
+.dark h2 span{
+  color: #2187E7;
+}
+
+.separator {
+  padding: 0 !important;
+  color: #fff;
+}
+
+.separator.blue {
+  padding-top: 60px !important;
+  padding-bottom: 60px !important;
+  background-color: #008ED6;
+}
+
+.separator.blue h2 span {
+  color: #000;
+}
+/*FOOTER STYLE*/
+#footer {
+  padding-bottom: 35px;
+  padding-top: 60px;
+  background-color: #000;
+  color: #aaa;
+}
+#footer p {
+  text-transform: uppercase;
+  font-size: 12px;
+  line-height: 22px;
+  text-align: center;
+  padding-bottom: 5px;
+}
+body{
+  /*background: url(https://static.wixstatic.com/media/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.jpg/v1/fill/w_1349,h_412,al_b,q_85,usm_0.66_1.00_0.01/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.webp);
+  */ background-attachment: fixed;
+   background-repeat: no-repeat;
+   background-size: cover;
+   height:100vh;
+   overflow:auto; 
+   }
+#footer .fa {
+  color: #008ED6;
+}
+.titletext{
+  text-align: center;
+  color: #1F2833 ;
+  font-size: 60px;
+}
+.titletextformark{
+  text-align: center;
+  color: #1F2833    ;
+}
+.proback{
+  background-color: #66FCF1;
+}

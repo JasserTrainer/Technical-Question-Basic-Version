@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css?family=Numans');
+body{
+  background: url(https://static.wixstatic.com/media/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.jpg/v1/fill/w_1349,h_412,al_b,q_85,usm_0.66_1.00_0.01/ea71bb_370144e721bc43c289bfb35fed3376d1~mv2_d_4500_2124_s_2.webp);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height:100vh;
+  overflow:auto;
+}
+
+.container{
+height: 100%;
+width: 80%;
+left: 7%;
+align-content: center;
+} 
+.texto{
+  color: black;
+}
+
+.card{
+height: 370px;
+margin-top: 45px;
+margin-bottom: auto;
+width: 600px;
+margin-left: 10px;
+background-color: #fff    !important;
+}
+
+.social_icon span{
+font-size: 60px;
+margin-left: 10px;
+color: #45A29E  ;
+}
+
+.social_icon span:hover{
+color:#276678  ;
+cursor: pointer;
+}
+
+.card-header h3{
+color: #fff;
+}
+
+.social_icon{
+position: absolute;
+right: 20px;
+top: -45px;
+}
+
+.input-group-prepend span{
+width: 50px;
+background-color: #45A29E ;
+color: black;
+border:0 !important;
+}
+
+input:focus{
+outline: 0 0 0 0  !important;
+box-shadow: 0 0 0 0 !important;
+
+}
+
+.remember{
+color: #fff;
+}
+
+.remember input
+{
+width: 20px;
+height: 20px;
+margin-left: 180px;
+margin-right: 5px;
+}
+
+.login_btn{
+color: black;
+background-color: #45A29E ;
+width: 140px;
+border-radius: 20px;
+}
+
+.login_btn:hover{
+color: black;
+background-color: #276678 ;
+}
+
+.links{
+color: white;
+}
+
+.links a{
+margin-left: 4px;
+}

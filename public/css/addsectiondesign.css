@@ -1,0 +1,50 @@
+.topmain{
+    left: 5%;
+    width: 90%;
+    top: 21%;
+    height:auto;
+    position: absolute;
+    padding: 30px;
+    border: none;
+    border-radius: 9px;
+    box-shadow: 2px 5px 15px #45A29E ;
+}
+.upload{
+    width: 490px;
+    height: 60px;
+    padding: 5px;
+    text-align: top;
+    margin-top: 30px;
+    margin-left: 350px;
+    border: #45A29E 1px solid;
+}
+.subbutton{
+margin-left: 150px;
+border: #9494a1 1px solid;
+background-color: #fff;
+}
+    .social-part .fa{
+        padding-right:20px;
+    }
+    ul li a{
+        margin-right: 20px;
+    }
+    
+    .contact-form{ margin-top:15px;}
+    .contact-form .textarea{ min-height:220px; resize:none;}
+    .form-control{ 
+      box-shadow:none;
+       border-color:#45A29E ; 
+       height:46px ;
+       width: 58%;
+       margin-left: 350px;
+       margin-top: 30px;
+      }
+    .form-control:focus{ box-shadow:none; border-color:#00b09c;}
+    .form-control-feedback{ line-height:50px;}
+    .main-btn{ margin-top: 40px; background:#45A29E ; border-color:#45A29E ; color:#fff;}
+    .main-btn:hover{ background:#45A29E ;color:#fff;}
+    .form-control-feedback {
+    line-height: 50px;
+    top: 0px;
+    }

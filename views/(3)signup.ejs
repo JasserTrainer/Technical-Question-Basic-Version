@@ -1,0 +1,79 @@
+<!Doctype html>
+<html>
+<head>
+     <meta charset="UTF-8">
+     <title>SignUp  | IT-TecQuestions</title>
+     <meta name="SignUp" content="width=device-width, initial-scale=1">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+        <link rel="stylesheet" href="/css/signupdesign.css">
+        
+</head>
+<body>
+    <section class="headersnew">  
+        <img src="/images/card2.jpg" alt="icon" width="60px" height="60px" class="iconnew">
+        <strong class="">IT-Tec Question</strong>
+        <ul class="">                 
+            <li class="">
+              <a href="/"> Home</a>
+            </li>
+            <li class="">
+                <a href="/Main"> Jobs Title</a>
+            </li>
+            <li class="">
+                <a href="/review"> Reviews</a>
+            </li>
+            <li class="">
+                <a href="<%= path %>"><%= name %></a>
+            </li>
+           
+            
+        </ul>
+    </section>
+    <section class="body">
+        <div class="container">
+            <!---heading---->
+                <header class="heading">Sign Up</header><hr></hr>
+               <!---Form starting----> 
+               <div class="row ">
+                   <form action="/signup" method="POST">
+                <!--- For Name---->
+                    <div class="col-sm-12">
+                        <div class="row">
+                            <div class="col-xs-8">
+                                <input type="text" name="fname" id="fname" placeholder="Enter your First Name" class="formitem">
+                        </div>
+                         </div>
+                    </div>
+                    <div class="col-sm-12">
+                        <div class="row">
+                           <div class ="col-xs-6">	 
+                                <input type="text" name="lname" id="lname" placeholder="Enter your Last Name" class="formitem">
+                           </div>
+                        </div>
+                    </div>
+                <!-----For email---->
+                    <div class="col-sm-12">
+                        <div class="row">
+                            <div class="col-xs-6"	>	 
+                                 <input type="email" name="email"  id="email"placeholder="Enter your email" class="formitem" >
+                            </div>
+                        </div>
+                    </div>
+                <!-----For Password and confirm password---->
+                     <div class="col-sm-12">
+                            <div class="row">
+                             <div class="col-xs-6">
+                                    <input type="password" name="password" id="password" placeholder="Enter your Password" class="formitem">
+                            </div>
+                     </div>     
+                <!-----For submit and reset button---->
+                     <input type="submit" value="Submit">
+                     <input type="reset" value="Reset">
+                   </form>
+                 </div>
+               </div>	 
+    </section>
+</body>		
+</html>
+	 
+	 

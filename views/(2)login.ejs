@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login | IT-TecQuestions</title>
+   <!--Made with love by Mutiullah Samim -->
+	<!--Bootsrap 4 CDN-->
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <!--Fontawesome CDN-->
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+	<!--Custom styles-->
+	<link rel="stylesheet" type="text/css" href="css/logindesign.css">
+    <link rel="stylesheet" href="css/navigation.css">
+</head>
+<body>
+    <section class="headersnew">        
+        <img src="/images/card2.jpg" alt="icon" width="60px" height="60px" class="iconnew">
+        <strong class="sitenamenew">IT-Tec Question</strong>
+        <ul class="navigationnew">                 
+            <li class="navitemnew activenew">
+              <a href="/" style="color: aqua; text-decoration: none;"> <span >Home</span></a>
+            </li>
+            <li class="navitemnew">
+              <a href="/Main"> <span >Jobs Title</span></a>
+          </li>
+          <li class="navitemnew">
+            <a href="/review"> <span >Reviews</span></a>
+        </li>
+            <li class="navitemnew">
+                <a href="<%= path %>"> <span ><%= name %></span></a>
+            </li>
+           
+          
+        </ul>
+    </section>
+      <section class="signin">
+        <div class="container">
+            <div class="d-flex justify-content-center h-100">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 style="color: black;">Sign In</h3>
+                        <div class="d-flex justify-content-end social_icon">
+                            <span><i class="fab fa-facebook-square"></i></span>
+                            <span><i class="fab fa-google-plus-square"></i></span>
+                            <span><i class="fab fa-twitter-square"></i></span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <form action="/login" method="POST">
+                            <div class="input-group form-group">
+                                <div class="input-group-prepend">
+                                    <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                </div>
+                                <input type="text" class="form-control" name="useremail" placeholder="username">
+                                
+                            </div>
+                            <div class="input-group form-group">
+                                <div class="input-group-prepend">
+                                    <span class="input-group-text"><i class="fas fa-key"></i></span>
+                                </div>
+                                <input type="password" name="password" class="form-control" placeholder="password">
+                            </div>
+                            <div class="row align-items-center remember texto">
+                                <input class="texto" type="checkbox" name="role" value="admin"><span class="texto">Login As Admin</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="submit" value="Login" class="btn float-right login_btn">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="card-footer">
+                        <div class="d-flex justify-content-center texto">
+                            Don't have an account?<a href="/signup">Sign Up</a>
+                        </div>
+                        <div class="d-flex justify-content-center">
+                            <a href="/resetpass">Forgot your password?</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </section>
+</body>
+</html>

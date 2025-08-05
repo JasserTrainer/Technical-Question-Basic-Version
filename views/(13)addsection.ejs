@@ -1,0 +1,65 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <title>Add Section | IT-TecQuestions</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="/css/addsectiondesign.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/navigation.css">
+  </head>
+    <body>
+      <section class="headersnew">
+                
+        <img src="/images/card2.jpg" alt="icon" width="60px" height="60px" class="iconnew">
+        <strong class="sitenamenew">IT-Tec Question</strong>
+        <ul class="navigationnew">                 
+            <li class="navitemnew activenew">
+              <a href="/"> <span >Home</span></a>
+            </li>
+            <li class="navitemnew">
+              <a href="/review"> <span >Reviews</span></a>
+          </li>
+            <li class="navitemnew">
+
+              <a href="<%= path %>"> <span ><%= name %></span></a>
+            </li>
+            
+        </ul>
+    </section>
+        <section class="topmain">
+              <div class="row">
+                  <img src="/images/add qus.jpeg" class="col-3" alt="" width="700px" height="280px" style="border-radius: 50%;">
+                  <form  action="/addsection" method="POST" enctype="multipart/form-data" role="form"  id="contact-form" class="contact-form col-9">
+                    <div class="col-12">
+                      <label for="" style="margin-left: 250px;">Name Of Section</label>
+                      <input type="text" class="form-control" name="sectionname" placeholder="Name Of Section">
+                    </div>
+                    <div class="col-12">
+                      <label for=""  style="margin-left: 250px;">Description Of Section</label>
+                      <input type="text" class="form-control" name="sectiondescription" placeholder="About The Section" style="height:125px;">
+                    </div>
+                    <div class="col-12">
+                      <label for=""  style="margin-left: 250px;">Poster Image of Section</label>
+                      <input   class="form-control" name="poimage" type="file"  placeholder="Upload an Image">
+                    </div>
+                    <% if(section=="sub"){ %>
+                      <div class="col-12">
+                        <label for=""  style="margin-left: 250px;">The Main Section</label>
+                        <select name="mainsections" id=""   class="form-control" >
+                          <% for (let o=0;o<sector.length;o++){ %>
+                            <option value="<%= sector[o].id%> "><%= sector[o].nameofSection %> </option>
+                          <% } %>
+                        </select>
+                      </div>
+                    <% } %>
+                    <div class="col-12">
+                      <button type="submit" class="btn main-btn pull-right">Add section</button>
+                    </div>
+                  </form>
+              </div>
+        </section>
+  </body>
+  </html>
+  

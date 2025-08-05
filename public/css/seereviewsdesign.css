@@ -1,0 +1,23 @@
+    .ratings i {
+        font-size: 23px;
+        color:#45A29E   ;
+        margin-left: 5px;
+      }
+    .container{
+      height: auto;
+      border: none;
+      box-shadow: 2px 2px 15px  #45A29E;
+      background-color: #fff;
+      border-radius: 10px;
+      width: 100%;
+      margin-top: 66px;
+    }
+    .container:hover{
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, .12), 0 4px 8px rgba(0, 0, 0, .06)
+    }
+
+    .content{
+      text-align: center;
+      margin-top: 30px;
+    }
